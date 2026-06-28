@@ -4,7 +4,6 @@ import Hero from "./Hero";
 export default function Home() {
   return (
     <div className="page">
-      <Hero />
       <section className="hero-section">
         <div className="hero-inner">
           <span className="hero-eyebrow">Missão Especial</span>
